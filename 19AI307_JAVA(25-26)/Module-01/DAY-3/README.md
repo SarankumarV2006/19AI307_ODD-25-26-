@@ -9,9 +9,9 @@ Display Factors of a Number
 
 ### Program to implement a Looping Statement using Java
 
-### Developed by: Yuvan Shankar M
+### Developed by: Sarankumar V
 
-### RegisterNumber: 212224220126
+### RegisterNumber: 212224220089
 
 
 ## AIM:
