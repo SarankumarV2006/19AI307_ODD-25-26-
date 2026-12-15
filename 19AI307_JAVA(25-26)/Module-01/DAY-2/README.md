@@ -17,8 +17,8 @@ A pirate ship has a code lock that only opens if:
 ## PROGRAM:
  
 ### Program to implement a conditional statement using Java
-### Developed by: Yuvan Shankar M
-### RegisterNumber: 212224220126
+### Developed by: Sarankumar V
+### RegisterNumber: 212224220089
 
 
 
