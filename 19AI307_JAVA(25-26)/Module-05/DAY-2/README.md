@@ -31,8 +31,8 @@ To write a Java program that serializes a collection of Student objects (ArrayLi
  ```
 /*
 Program to implement a Serialization and Deserialization using Java
-Developed by: Yuvan Shankar M
-RegisterNumber: 212224220126
+Developed by: Sarankumar V
+RegisterNumber: 212224220089
 */
 ```
 
